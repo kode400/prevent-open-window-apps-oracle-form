@@ -1,0 +1,4 @@
+{
+  "path_config": "config\\formName.json",
+  "path_config_job": "config\\jobConfig.json"
+}
